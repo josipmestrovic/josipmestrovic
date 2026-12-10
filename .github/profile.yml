@@ -1,0 +1,12 @@
+theme: default
+columns: 2
+output:
+  branch: metrics
+  dir: .
+plugins:
+  - activity
+  - community
+  - repositories: { top: 6 }
+  - streaks: { timezone: Europe/Zagreb }
+  - commits
+  - calendar: { style: isometric, span: 2 }
