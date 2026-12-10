@@ -1,0 +1,12 @@
+name: Profile cards
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+jobs:
+  cairn:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: kylebrowning/cairn@v1
