@@ -1,0 +1,53 @@
+{
+  "card" : {
+    "blocks" : [
+      {
+        "barList" : {
+          "_0" : [
+            {
+              "color" : "#4F5D95",
+              "label" : "PHP",
+              "raw" : 24186633,
+              "value" : "66%"
+            },
+            {
+              "color" : "#f1e05a",
+              "label" : "JavaScript",
+              "raw" : 5503242,
+              "value" : "15%"
+            },
+            {
+              "color" : "#3178c6",
+              "label" : "TypeScript",
+              "raw" : 5349782,
+              "value" : "15%"
+            },
+            {
+              "color" : "#ff3e00",
+              "label" : "Svelte",
+              "raw" : 1401405,
+              "value" : "4%"
+            },
+            {
+              "color" : "#3572A5",
+              "label" : "Python",
+              "raw" : 210350,
+              "value" : "<1%"
+            },
+            {
+              "color" : "#c6538c",
+              "label" : "SCSS",
+              "raw" : 29137,
+              "value" : "<1%"
+            }
+          ]
+        }
+      }
+    ],
+    "icon" : "language",
+    "id" : "languages",
+    "span" : 1,
+    "title" : "Languages"
+  },
+  "generatedAt" : "2026-12-12T05:26:51Z"
+}

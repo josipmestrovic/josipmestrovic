@@ -1,0 +1,71 @@
+{
+  "card" : {
+    "blocks" : [
+      {
+        "stat" : {
+          "_0" : {
+            "dense" : false,
+            "icon" : "commit",
+            "label" : "Commits",
+            "value" : "1,417"
+          }
+        }
+      },
+      {
+        "stat" : {
+          "_0" : {
+            "dense" : false,
+            "icon" : "pr",
+            "label" : "PRs opened",
+            "value" : "184"
+          }
+        }
+      },
+      {
+        "stat" : {
+          "_0" : {
+            "dense" : false,
+            "icon" : "merge",
+            "label" : "PRs reviewed",
+            "value" : "8"
+          }
+        }
+      },
+      {
+        "stat" : {
+          "_0" : {
+            "dense" : false,
+            "icon" : "issue",
+            "label" : "Issues opened",
+            "value" : "148"
+          }
+        }
+      },
+      {
+        "stat" : {
+          "_0" : {
+            "dense" : false,
+            "icon" : "comment",
+            "label" : "Issue comments",
+            "value" : "74"
+          }
+        }
+      },
+      {
+        "stat" : {
+          "_0" : {
+            "dense" : false,
+            "icon" : "people",
+            "label" : "Contributed to",
+            "value" : "1"
+          }
+        }
+      }
+    ],
+    "icon" : "flame",
+    "id" : "activity",
+    "span" : 1,
+    "title" : "Activity"
+  },
+  "generatedAt" : "2026-12-12T05:26:51Z"
+}
