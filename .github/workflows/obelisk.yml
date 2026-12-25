@@ -10,8 +10,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: josipmestrovic/obelisk-stats@PHASE5_SHA # TODO: replace PHASE5_SHA with the merge commit SHA of Phase 5 on josipmestrovic/obelisk-stats after it is merged
+      - uses: josipmestrovic/obelisk-stats@e8845c5447039ac4728d869c1f66d3d86f5dc6ee
         with:
-          token: ${{ secrets.OBELISK_TOKEN }}
+          token: ${{ secrets.OBELISK_TOKEN || github.token }}
           config: .github/obelisk.yml
           build_from_source: true
