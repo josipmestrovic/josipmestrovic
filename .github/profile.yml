@@ -7,5 +7,4 @@ plugins:
   - activity
   - languages: { top: 8, ignore: [HTML, CSS, Shell, PLpgSQL, jq, Dockerfile] }
   - streaks: { timezone: Europe/Zagreb }
-  - commits
   - calendar: { style: isometric, span: 2 }
