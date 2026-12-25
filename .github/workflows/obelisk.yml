@@ -10,7 +10,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: josipmestrovic/obelisk-stats@7836f1b9f5a82eb50f59b7f8e6bad8b4a77ccd9b
+      - uses: josipmestrovic/obelisk-stats@b651059e2b41c297c6c246b4b70580b747badd14
         with:
           token: ${{ secrets.OBELISK_TOKEN || github.token }}
           config: .github/obelisk.yml
