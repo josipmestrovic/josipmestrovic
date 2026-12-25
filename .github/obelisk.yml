@@ -1,6 +1,7 @@
 user: josipmestrovic
 timezone: Europe/Zagreb
 include_private: false
+exclude_forks: true
 theme: both
 columns: 2
 exclude_repos:
