@@ -1,0 +1,17 @@
+name: Obelisk profile cards
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+jobs:
+  obelisk:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: josipmestrovic/obelisk-stats@PHASE5_SHA # TODO: replace PHASE5_SHA with the merge commit SHA of Phase 5 on josipmestrovic/obelisk-stats after it is merged
+        with:
+          token: ${{ secrets.OBELISK_TOKEN }}
+          config: .github/obelisk.yml
+          build_from_source: true
