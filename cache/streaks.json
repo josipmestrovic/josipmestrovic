@@ -1,0 +1,53 @@
+{
+  "card" : {
+    "blocks" : [
+      {
+        "statGrid" : {
+          "_0" : [
+            {
+              "accent" : true,
+              "label" : "current streak",
+              "value" : "34 days"
+            },
+            {
+              "accent" : false,
+              "label" : "best streak",
+              "value" : "34 days"
+            }
+          ]
+        }
+      },
+      {
+        "divider" : {
+          "_0" : "commits \/ week"
+        }
+      },
+      {
+        "sparkline" : {
+          "_0" : {
+            "label" : "221",
+            "values" : [
+              15,
+              0,
+              1,
+              2,
+              238,
+              28,
+              198,
+              438,
+              370,
+              470,
+              621,
+              221
+            ]
+          }
+        }
+      }
+    ],
+    "icon" : "zap",
+    "id" : "streaks",
+    "span" : 1,
+    "title" : "Streaks"
+  },
+  "generatedAt" : "2026-12-25T08:06:55Z"
+}
