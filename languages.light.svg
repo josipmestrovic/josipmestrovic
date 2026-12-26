@@ -9,11 +9,11 @@
 <rect x="14" y="76" width="8" height="8" fill="#3178c6" rx="4"/>
 <text x="28" y="84" fill="#1f2328" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif">JS / TS</text>
 <rect x="146" y="77" width="335" height="6" fill="#eaeef2" rx="3" class="share-track"/>
-<rect x="146" y="77" width="154" height="6" fill="#3178c6" rx="3" class="share-bar"/>
+<rect x="146" y="77" width="161" height="6" fill="#3178c6" rx="3" class="share-bar"/>
 <rect x="14" y="100" width="8" height="8" fill="#ff3e00" rx="4"/>
 <text x="28" y="108" fill="#1f2328" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif">Svelte</text>
 <rect x="146" y="101" width="335" height="6" fill="#eaeef2" rx="3" class="share-track"/>
-<rect x="146" y="101" width="20" height="6" fill="#ff3e00" rx="3" class="share-bar"/>
+<rect x="146" y="101" width="21" height="6" fill="#ff3e00" rx="3" class="share-bar"/>
 <rect x="14" y="124" width="8" height="8" fill="#3572a5" rx="4"/>
 <text x="28" y="132" fill="#1f2328" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif">Python</text>
 <rect x="146" y="125" width="335" height="6" fill="#eaeef2" rx="3" class="share-track"/>
