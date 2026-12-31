@@ -10,5 +10,5 @@
 <text x="481" y="80" fill="#e6edf3" font-size="13" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600" text-anchor="end">287</text>
 <path d="M8 1.75a6.25 6.25 0 1 0 0 12.5 6.25 6.25 0 0 0 0-12.5Zm0 1.5a4.75 4.75 0 1 1 0 9.5 4.75 4.75 0 0 1 0-9.5Zm0 2.1a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3Zm-.75 3.4h1.5v3.1h-1.5V8.75Z" fill="#8b949e" transform="translate(14 90) scale(0.875)"/>
 <text x="36" y="102" fill="#8b949e" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif">Issues opened</text>
-<text x="481" y="102" fill="#e6edf3" font-size="13" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600" text-anchor="end">237</text>
+<text x="481" y="102" fill="#e6edf3" font-size="13" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600" text-anchor="end">238</text>
 </svg>
