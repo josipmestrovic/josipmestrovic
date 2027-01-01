@@ -6,7 +6,7 @@
 <text x="38" y="62" fill="#1f2328" font-size="22" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700">49</text>
 <text x="74" y="62" fill="#59636e" font-size="12" font-family="Segoe UI, Helvetica, Arial, sans-serif">stars</text>
 <defs><linearGradient id="obelisk-stargazers-fill-light" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0969da" stop-opacity="0.28"/><stop offset="100%" stop-color="#0969da" stop-opacity="0"/></linearGradient></defs>
-<path d="M14,118 L14,117.13 L37.35,118 L60.7,118 L84.05,118 L107.4,118 L130.75,118 L154.1,118 L177.45,118 L200.8,118 L224.15,118 L247.5,118 L270.85,118 L294.2,118 L317.55,117.13 L340.9,118 L364.25,118 L387.6,118 L410.95,118 L434.3,118 L457.65,117.13 L481,78 L481,118 Z" fill="url(#obelisk-stargazers-fill-light)"/>
-<polyline points="14,117.13 37.35,118 60.7,118 84.05,118 107.4,118 130.75,118 154.1,118 177.45,118 200.8,118 224.15,118 247.5,118 270.85,118 294.2,118 317.55,117.13 340.9,118 364.25,118 387.6,118 410.95,118 434.3,118 457.65,117.13 481,78" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="481" cy="78" r="2.5" fill="#0969da"/>
+<path d="M14,118 L14,117.13 L36.24,118 L58.48,118 L80.71,118 L102.95,118 L125.19,118 L147.43,118 L169.67,118 L191.9,118 L214.14,118 L236.38,118 L258.62,118 L280.86,118 L303.1,117.13 L325.33,118 L347.57,118 L369.81,118 L392.05,118 L414.29,118 L436.52,117.13 L458.76,78 L481,118 L481,118 Z" fill="url(#obelisk-stargazers-fill-light)"/>
+<polyline points="14,117.13 36.24,118 58.48,118 80.71,118 102.95,118 125.19,118 147.43,118 169.67,118 191.9,118 214.14,118 236.38,118 258.62,118 280.86,118 303.1,117.13 325.33,118 347.57,118 369.81,118 392.05,118 414.29,118 436.52,117.13 458.76,78 481,118" fill="none" stroke="#0969da" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="481" cy="118" r="2.5" fill="#0969da"/>
 </svg>
